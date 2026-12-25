@@ -1,0 +1,14 @@
+name: Lust
+version: 1.0.0
+main: me.smp.lust.LustPlugin
+api-version: '1.21'
+author: you
+description: Lust spear from Seven Deadly Sins
+commands:
+  lust:
+    description: Give the Lust spear
+    usage: /lust [player]
+    permission: lust.give
+permissions:
+  lust.give:
+    default: op
